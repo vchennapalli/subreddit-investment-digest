@@ -1,0 +1,25 @@
+# Example configuration. Copy to sources.yaml and edit.
+# Subreddits are read-only. Per-source weights control how heavily each
+# source contributes to the aggregated ticker ranking.
+
+reddit:
+  lookback_days: 7
+  min_post_score: 25
+  min_comment_score: 15
+  top_comments_per_post: 10
+  subreddits:
+    - name: SecurityAnalysis
+      weight: 5.0
+    - name: ValueInvesting
+      weight: 4.0
+    - name: investing
+      weight: 2.5
+    - name: stocks
+      weight: 2.0
+
+comment_weight_factor: 0.5
+
+aggregation:
+  top_n_for_analysis: 3
+  min_mentions: 2
+  recency_half_life_days: 4
